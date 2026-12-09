@@ -285,7 +285,7 @@
                                  },
                      "1.11.27":  {
                                      "from":  "1.11.24",
-                                     "notes":  "界面与服务器地址更新（累计本次全部改动）：\n· 服务器地址切换到正式服 k5.ctymc.cn:16779，季节 / 天气 / 钓鱼数据取自 k5.ctymc.cn:16733\n· 季节与钓鱼比赛合并成一张卡片：左右滑动切换两页，左滑下一页、右滑上一页，带缓动和页点\n· 天气与游戏内时间并入钓鱼比赛页，不再单独占位\n· 所有卡片改为玻璃透明风格，背景图可以透出来\n· 底部通栏卡片改成右栏小卡片（玩家名 / 正版·离线登录 / 启动），与上方卡片同宽对齐\n· 移除主线路、备用线路和日志显示，卡片高度重新排布\n· 设置里整合背景切换与字体切换；公告标题精简为「公告」，内容改为本次更新说明\n· 修复季节文字显示错乱（嵌套字段解析错误）\n\n整合包更新：\n· 新增 Slate 系列界面模组（Core / Menu / HUD / Chat / Quests / Teams / Shops / Crafting / Building / Multiplayer / Profile / Config / Server / EarlyWindow），取代原来的 FTB 任务 / 团队 / 区块与 FancyMenu 界面\n· 删除 10 个旧模组：ftb-quests、ftb-teams、ftb-chunks、ftbquestlocalizer、questsadditions、certain_questing_additions、fancymenu、drippyloadingscreen、chat_heads、online_detector\n· 樱缘证券交易所 sunlitstocks 0.8.3：划入股市免手续费、划出收 0.5%，买入免手续费、卖出收 0.3%，新增每 2 分钟一次的独立买卖波动（K 线量能）\n· MuoniumPlayer 升级到 2.7.4\n· 新增材质包 Slate汉化、主菜单Logo，并更新 Slate汉化内容\n· 同步股市配置 config\\sunlitstocks.properties\n\n· 版本号 v1.11.27\n",
+                                     "notes":  "界面与服务器地址更新（累计本次全部改动）：\n· 服务器地址切换到正式服 k5.ctymc.cn:16779，季节 / 天气 / 钓鱼数据取自 k5.ctymc.cn:16733\n· 季节与钓鱼比赛合并成一张卡片：左右滑动切换两页，左滑下一页、右滑上一页，带缓动和页点\n· 天气与游戏内时间并入钓鱼比赛页，不再单独占位\n· 所有卡片改为玻璃透明风格，背景图可以透出来\n· 底部通栏卡片改成右栏小卡片（玩家名 / 正版·离线登录 / 启动），与上方卡片同宽对齐\n· 移除主线路、备用线路和日志显示，卡片高度重新排布\n· 设置里整合背景切换与字体切换；公告标题精简为「公告」，内容改为本次更新说明\n· 修复季节文字显示错乱（嵌套字段解析错误）\n\n整合包更新：\n· 新增 Slate 系列界面模组（Core / Menu / HUD / Chat / Quests / Teams / Shops / Crafting / Building / Multiplayer / Profile / Config / Server / EarlyWindow），取代原来的 FTB 任务 / 团队 / 区块与 FancyMenu 界面\n· 删除 10 个旧模组：ftb-quests、ftb-teams、ftb-chunks、ftbquestlocalizer、questsadditions、certain_questing_additions、fancymenu、drippyloadingscreen、chat_heads、online_detector\n· 樱缘证券交易所 sunlitstocks 0.8.3：划入股市免手续费、划出收 0.5%，买入免手续费、卖出收 0.3%，新增每 2 分钟一次的独立买卖波动（K 线量能）\n· MuoniumPlayer 升级到 2.7.4\n· 新增材质包 Slate汉化、主菜单Logo，并同步启用状态（options.txt / configureddefaults\\options.txt）\n· 同步股市配置 config\\sunlitstocks.properties\n· 更新会同步画面与按键默认设置，旧文件备份在启动器 data\\backup 下\n\n· 版本号 v1.11.27\n",
                                      "patches":  [
                                                      {
                                                          "name":  "启动器",
@@ -296,8 +296,8 @@
                                                      {
                                                          "name":  "整合包",
                                                          "url":  "v1.11.27/patch-pack-1.11.27.zip",
-                                                         "sha1":  "0193fc0f0cd4d9149be9c0c29f79ab2d498c3555",
-                                                         "size":  36028481
+                                                         "sha1":  "4ed1f3f2084626c7ea648ba3239f65d6367b2e68",
+                                                         "size":  36037533
                                                      }
                                                  ]
                                  }
