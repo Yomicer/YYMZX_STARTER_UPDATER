@@ -1,5 +1,5 @@
 {
-  "latest": "1.11.29",
+  "latest": "1.11.30",
   "versions": {
     "1.11.1": {
       "from": "1.11.0",
@@ -334,6 +334,24 @@
           "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Yomicer/YYMZX_STARTER_UPDATER/main/v1.11.29/patch-pack-1.11.29.zip",
           "sha1": "2837b0c1bb96b58647c600f815ef35b8ae56ba5d",
           "size": 9453135
+        }
+      ]
+    },
+    "1.11.30": {
+      "from": "1.11.29",
+      "notes": "本次更新 v1.11.30：\n· 新增 FPS 减速器（FPS Reducer）：切到后台或长时间不操作时自动降低帧率，减少显卡占用和发热，回到游戏立刻恢复\n· 启动窗口提供者从 slate_early_window 改为 fmlearlywindow（Forge 自带），恢复原版启动画面\n· 进游戏时的加载动画恢复原版默认样式（移除自定义加载画面）\n· 启动器修复部分网络下更新失败（证书校验失败 / 连接被中断）的问题，下载补丁会自动切换 gh-proxy、raw、jsDelivr 等镜像\n\n回退更新 v1.11.29：恢复经典界面\n· 移除 Slate 系列界面模组（共 14 个），界面回到原来的经典风格\n· 移除主菜单定制资源包，主菜单恢复原版样式和 logo，并清理 options.txt 里失效的资源包引用\n· 恢复主菜单与加载界面：FancyMenu、Drippy Loading Screen\n· 恢复 FTB 任务、FTB 团队、FTB 区块，以及任务汉化和任务扩展\n· 恢复 EMI / REMI 物品与配方浏览界面\n· 恢复聊天头像、在线检测这些原界面增强\n· 存档、背包、领地、任务进度和按键设置都不受影响",
+      "patches": [
+        {
+          "name": "启动器",
+          "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Yomicer/YYMZX_STARTER_UPDATER/main/v1.11.30/patch-launcher-1.11.30.zip",
+          "sha1": "b08708144f97579d4cea6eed6d2788d433551d65",
+          "size": 124077
+        },
+        {
+          "name": "整合包",
+          "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Yomicer/YYMZX_STARTER_UPDATER/main/v1.11.30/patch-pack-1.11.30.zip",
+          "sha1": "705e6e5e2fb9469838b7f9fa3427d0007dbd2b80",
+          "size": 116682
         }
       ]
     }
