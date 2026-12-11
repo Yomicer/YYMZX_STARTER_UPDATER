@@ -1,341 +1,341 @@
 {
-    "latest":  "1.11.29",
-    "versions":  {
-                     "1.11.1":  {
-                                    "from":  "1.11.0",
-                                    "notes":  "一键更新正式接入：\n· 右上角「检查更新」→「立即更新」，自动下载补丁、sha1 校验、备份后覆盖，重启生效\n· 更新源：GitHub 仓库 Yomicer/YYMZX_STARTER_UPDATER，直连失败自动切 jsDelivr 镜像\n· 公告新增「一键更新功能已接入」说明\n· 玩家存档、光影、按键设置不会被覆盖",
-                                    "patches":  [
-                                                    {
-                                                        "name":  "启动器",
-                                                        "url":  "v1.11.1/patch-launcher-1.11.1.zip",
-                                                        "sha1":  "3d476666657a42eacb6193fd441dd08aefa55947",
-                                                        "size":  89929
-                                                    }
-                                                ]
-                                },
-                     "1.11.2":  {
-                                    "from":  "1.11.1",
-                                    "notes":  "跨版本增量更新：\n· 落后多个版本时按顺序逐级打补丁（1.11.0 → 1.11.1 → 1.11.2）\n· 更新源新增国内镜像：testingcf / fastly jsDelivr、gh-proxy，GitHub 直连被墙也能更新\n· 更新完成后重启启动器，版本号即为 1.11.2",
-                                    "patches":  [
-                                                    {
-                                                        "name":  "启动器",
-                                                        "url":  "v1.11.2/patch-launcher-1.11.2.zip",
-                                                        "sha1":  "949ebdd179deaecb5415feabc620b06316f5ccfc",
-                                                        "size":  92969
-                                                    }
-                                                ]
-                                },
-                     "1.11.3":  {
-                                    "from":  "1.11.2",
-                                    "notes":  "这次更新的是界面：\n· 打开启动器后自动检测一次更新，有新版直接弹窗\n· 更新弹窗改为无边框圆角样式，可拖动，右上角关闭 / Esc 关闭\n· 弹窗按钮换成樱花粉圆润样式，设置里的保存、浏览也一起换了\n· 版本号更新为 v1.11.3",
-                                    "patches":  [
-                                                    {
-                                                        "name":  "启动器",
-                                                        "url":  "v1.11.3/patch-launcher-1.11.3.zip",
-                                                        "sha1":  "009f36fb032080be49cf4cc68fc98691ecf3bf70",
-                                                        "size":  96442
-                                                    }
-                                                ]
-                                },
-                     "1.11.4":  {
-                                    "from":  "1.11.3",
-                                    "notes":  "界面更新 + 修复闪烁：\n· 修复鼠标移动时界面元素一会儿少这个一会儿少那个（圆角改用窗口裁剪，不再用透明背景）\n· 主窗口圆角半径 36，设置 / 启动日志 / 更新详情 三个弹窗无边框圆角、可拖动、Esc 关闭\n· 按钮统一樱花粉 / 奶油圆润样式\n· 取消启动自动检查，改为手动点「检查更新」\n· 版本号 v1.11.4",
-                                    "patches":  [
-                                                    {
-                                                        "name":  "启动器",
-                                                        "url":  "v1.11.4/patch-launcher-1.11.4.zip",
-                                                        "sha1":  "4d72a94cdf82aadbf5ad01efcb6a8db67f91aac1",
-                                                        "size":  100796
-                                                    }
-                                                ]
-                                },
-                     "1.11.5":  {
-                                    "from":  "1.11.4",
-                                    "notes":  "测试版（基于新的 1.11.4）：\n· 本版只改版本号，用于验证 1.11.4 → 1.11.5 的一键更新流程\n· 已包含 1.11.4 的闪烁修复与圆角界面\n· 更新完成后重启，左上角显示 v1.11.5",
-                                    "patches":  [
-                                                    {
-                                                        "name":  "启动器",
-                                                        "url":  "v1.11.5/patch-launcher-1.11.5.zip",
-                                                        "sha1":  "bbba98fbf296d30b0e8cb35a5cd7121aac2f0327",
-                                                        "size":  100827
-                                                    }
-                                                ]
-                                },
-                     "1.11.6":  {
-                                    "from":  "1.11.5",
-                                    "notes":  "检查更新修复：\n· 修复「GitHub 已发布新版本，启动器却提示已是最新」：jsDelivr 镜像会缓存旧清单，现在会继续询问后面的源，取版本号最高的清单\n· 更新源顺序调整：GitHub 直连 → gh-proxy 实时反代 → jsDelivr（cdn / testingcf / fastly），优先使用不缓存的源\n· 检查失败时会列出已尝试的镜像；总耗时仍限制在 30 秒内\n· 版本号 v1.11.6",
-                                    "patches":  [
-                                                    {
-                                                        "name":  "启动器",
-                                                        "url":  "v1.11.6/patch-launcher-1.11.6.zip",
-                                                        "sha1":  "69a2ccbb68ae41d7ef386443011e35b6f490bf6a",
-                                                        "size":  96509
-                                                    }
-                                                ]
-                                },
-                     "1.11.7":  {
-                                    "from":  "1.11.6",
-                                    "notes":  "测试版（基于修好检查更新的 1.11.6）：\n· 本版只改版本号，用于验证真实升级流程：1.11.6 → 1.11.7\n· 桌面端为 1.11.6，点「检查更新」应当能发现 v1.11.7 并直接升级\n· 更新完成后重启，左上角标题显示 v1.11.7",
-                                    "patches":  [
-                                                    {
-                                                        "name":  "启动器",
-                                                        "url":  "v1.11.7/patch-launcher-1.11.7.zip",
-                                                        "sha1":  "10575060a96507236e16a353f9831ebfa6ac5702",
-                                                        "size":  96511
-                                                    }
-                                                ]
-                                },
-                     "1.11.8":  {
-                                    "from":  "1.11.7",
-                                    "notes":  "修复「更新失败：另一个程序正在使用此文件」\n· 启动器运行中会占用 app\\SunlitLauncher.jar，Windows 下无法直接覆盖，之前会报「更新失败」\n· 现在遇到被占用的文件会先放进 data\\update\\staged，点「重启启动器」后由脚本在退出后自动替换，再拉起启动器\n· 其余可覆盖的文件仍然立即更新，旧文件照常备份到 data\\backup\\\u003c时间戳\u003e\n· 更新窗口会提示「还有 N 个文件在启动器运行中无法覆盖，重启时自动替换」\n· 版本号 v1.11.8",
-                                    "patches":  [
-                                                    {
-                                                        "name":  "启动器",
-                                                        "url":  "v1.11.8/patch-launcher-1.11.8.zip",
-                                                        "sha1":  "568f11d80745e771f860a211eb8864b3d2a18903",
-                                                        "size":  98813
-                                                    }
-                                                ]
-                                },
-                     "1.11.9":  {
-                                    "from":  "1.11.8",
-                                    "notes":  "测试版（基于修好「文件占用」的 1.11.8）：\n· 本版只改版本号，用于验证真实升级流程：1.11.8 → 1.11.9\n· 桌面端为 1.11.8，点「检查更新」应发现 v1.11.9，点「立即更新」后按提示重启\n· 重启时脚本会在退出后替换 jar 再拉起启动器，左上角标题应变为 v1.11.9",
-                                    "patches":  [
-                                                    {
-                                                        "name":  "启动器",
-                                                        "url":  "v1.11.9/patch-launcher-1.11.9.zip",
-                                                        "sha1":  "b49cfb9b325667125212125c2cb6243c4a73a275",
-                                                        "size":  98813
-                                                    }
-                                                ]
-                                },
-                     "1.11.10":  {
-                                     "from":  "1.11.9",
-                                     "notes":  "新增正版 / 离线两种登录方式\n· 右下角多了一行账号状态：「正版 · 名字」或「离线 · 名字」，旁边是「正版登录」「离线登录」两个按钮\n· 正版登录走微软设备码流程：弹窗里给出代码和 https://www.microsoft.com/link，浏览器授权后自动取回 Minecraft 档案，无需手动填令牌\n· 登录信息保存在 data\\account.json，下次启动自动用 refresh_token 续期；令牌过期会在启动前自动刷新\n· 正版启动时用户名 / UUID / 访问令牌都来自正版档案（userType=msa），离线沿用原来的 OfflinePlayer UUID\n· 离线登录仍然可以随时切回，正版令牌会保留\n· 版本号 v1.11.10",
-                                     "patches":  [
-                                                     {
-                                                         "name":  "启动器",
-                                                         "url":  "v1.11.10/patch-launcher-1.11.10.zip",
-                                                         "sha1":  "a611a23afa253f404060c6dc429f0facaf43f7cd",
-                                                         "size":  110873
-                                                     }
-                                                 ]
-                                 },
-                     "1.11.11":  {
-                                     "from":  "1.11.10",
-                                     "notes":  "修复正版登录失败（Remote host terminated the handshake）\n· 原因是启动器所在网络下 Java 走 IPv6 连 login.live.com 会被重置握手，现在统一强制 IPv4（启动器与打包参数都加了）\n· 正版登录的「等待浏览器授权」不再报握手错误；网络类错误也会给出中文提示\n· 顺带让更新检查在同样网络下更稳（jsDelivr 的握手失败也是同一原因）\n· 版本号 v1.11.11",
-                                     "patches":  [
-                                                     {
-                                                         "name":  "启动器",
-                                                         "url":  "v1.11.11/patch-launcher-1.11.11.zip",
-                                                         "sha1":  "75e3ffcae595362d6499ca66f06251d1a9c1f5fe",
-                                                         "size":  111252
-                                                     }
-                                                 ]
-                                 },
-                     "1.11.12":  {
-                                     "from":  "1.11.11",
-                                     "notes":  "界面优化：\n· 右侧「服务器」卡片里的服务器 logo 放大（28 → 46 像素），卡片高度相应加高，不再挤在一起\n· 更新详情里的启动器更新记录只保留 v1.11.5 及以后，清掉更早的历史\n· 版本号 v1.11.12",
-                                     "patches":  [
-                                                     {
-                                                         "name":  "启动器",
-                                                         "url":  "v1.11.12/patch-launcher-1.11.12.zip",
-                                                         "sha1":  "2d88f840ec49bb3d31157688c10f14f97b6b6a4e",
-                                                         "size":  113521
-                                                     }
-                                                 ]
-                                 },
-                     "1.11.13":  {
-                                     "from":  "1.11.12",
-                                     "notes":  "测试版（基于放大服务器 logo 的 1.11.12）：\n· 本版只改版本号，用于验证真实升级流程：1.11.12 → 1.11.13\n· 桌面端为 1.11.12，点「检查更新」应发现 v1.11.13，点「立即更新」后按提示重启\n· 重启后左上角标题应变为 v1.11.13",
-                                     "patches":  [
-                                                     {
-                                                         "name":  "启动器",
-                                                         "url":  "v1.11.13/patch-launcher-1.11.13.zip",
-                                                         "sha1":  "e3ba7c9889384b6b456beb203647202f6079fe6a",
-                                                         "size":  111270
-                                                     }
-                                                 ]
-                                 },
-                     "1.11.14":  {
-                                     "from":  "1.11.13",
-                                     "notes":  "可爱风与提示优化：\n· 全部界面字体换成自带的「站酷快乐体」（assets\\fonts\\ZCOOLKuaiLe-Regular.ttf），按钮、标题、公告、日志都是圆润可爱的字形\n· 检查更新发现新版本时，右上角按钮会变成樱花粉实心 +「发现 v版本号」，白字看得清（以前白字在奶油底上看不见）\n· 没有新版本时按钮恢复成原来的奶油描边样式\n· 更新详情、更新窗口正文仍用支持 emoji 的字体，表情不会变方框\n· 版本号 v1.11.14",
-                                     "patches":  [
-                                                     {
-                                                         "name":  "启动器",
-                                                         "url":  "v1.11.14/patch-launcher-1.11.14.zip",
-                                                         "sha1":  "f016bb06ae77dbf0fef4791b78c3a07aac3841fc",
-                                                         "size":  1222986
-                                                     }
-                                                 ]
-                                 },
-                     "1.11.15":  {
-                                     "from":  "1.11.14",
-                                     "notes":  "测试版（基于可爱字体 + 粉色更新按钮的 1.11.14）：\n· 本版只改版本号，用于验证真实升级流程：1.11.14 → 1.11.15\n· 桌面端为 1.11.14，点「检查更新」应发现 v1.11.15，按钮变粉色并弹窗\n· 点「立即更新」后按提示重启，标题应变为 v1.11.15",
-                                     "patches":  [
-                                                     {
-                                                         "name":  "启动器",
-                                                         "url":  "v1.11.15/patch-launcher-1.11.15.zip",
-                                                         "sha1":  "65ce28a4d4db373e1af2335c04db327ea41163b8",
-                                                         "size":  111918
-                                                     }
-                                                 ]
-                                 },
-                     "1.11.16":  {
-                                     "from":  "1.11.15",
-                                     "notes":  "多种可爱字体 + 字体切换：\n· 新增字体包（assets\\fonts）：快乐体、云朵体、软萌体、手写体、清新体、行书体，共 6 种\n· 顶栏新增「切换字体」按钮，弹窗里每一行都用对应字体渲染预览（「快乐体 扛起锄头 · 樱缘梦之乡」），点一下就切换并立即生效\n· 当前字体在列表里用樱花粉高亮 +「使用中」标记；选择会记进 config.json，下次启动沿用\n· 往 启动器\\assets\\fonts 里放入新的 ttf/otf，字体会自动出现在列表里（比如你自己找的描边字体）\n· 更新详情、更新说明正文仍用支持 emoji 的字体，表情不会变方框\n· 版本号 v1.11.16",
-                                     "patches":  [
-                                                     {
-                                                         "name":  "启动器",
-                                                         "url":  "v1.11.16/patch-launcher-1.11.16.zip",
-                                                         "sha1":  "94133506f05e3295351787e814e9ff82dd5211d3",
-                                                         "size":  7339670
-                                                     }
-                                                 ]
-                                 },
-                     "1.11.17":  {
-                                     "from":  "1.11.16",
-                                     "notes":  "测试版（基于多字体切换的 1.11.16）：\n· 本版只改版本号，用于验证真实升级流程：1.11.16 → 1.11.17\n· 桌面端为 1.11.16，点「检查更新」应发现 v1.11.17，按钮变粉色并弹窗\n· 点「立即更新」后按提示重启，标题应变为 v1.11.17",
-                                     "patches":  [
-                                                     {
-                                                         "name":  "启动器",
-                                                         "url":  "v1.11.17/patch-launcher-1.11.17.zip",
-                                                         "sha1":  "7df3b27c99e8cadec3f622f41df5228af91f0ad6",
-                                                         "size":  118151
-                                                     }
-                                                 ]
-                                 },
-                     "1.11.18":  {
-                                     "from":  "1.11.17",
-                                     "notes":  "界面字号放大：\n· 公告正文 12 → 14，标题 15 → 17\n· 服务器卡片：标题 14 → 16，「在线 x / y」20 → 22，版本/延迟/MOTD 11 → 13，卡片加高\n· 世界 · 季节卡片：标题 14 → 16，主要数值 16 → 20，副文字 10 → 12，卡片加高\n· 底部状态栏：主线路/备用 12 → 14，Java/内存信息 10 → 12\n· 快捷卡片标题 14 → 16，保持与其它卡片一致\n· 版本号 v1.11.18",
-                                     "patches":  [
-                                                     {
-                                                         "name":  "启动器",
-                                                         "url":  "v1.11.18/patch-launcher-1.11.18.zip",
-                                                         "sha1":  "b752d0b6294012627d21611cd263c2ce459138da",
-                                                         "size":  118164
-                                                     }
-                                                 ]
-                                 },
-                     "1.11.19":  {
-                                     "from":  "1.11.18",
-                                     "notes":  "测试版（基于字号放大的 1.11.18）：\n· 本版只改版本号，用于验证真实升级流程：1.11.18 → 1.11.19\n· 桌面端为 1.11.18，点「检查更新」应发现 v1.11.19，按钮变粉色并弹窗\n· 点「立即更新」后按提示重启，标题应变为 v1.11.19",
-                                     "patches":  [
-                                                     {
-                                                         "name":  "启动器",
-                                                         "url":  "v1.11.19/patch-launcher-1.11.19.zip",
-                                                         "sha1":  "a4f3f3824c55952d46eb1f2cfc1acb3657c0f377",
-                                                         "size":  118162
-                                                     }
-                                                 ]
-                                 },
-                     "1.11.20":  {
-                                     "from":  "1.11.19",
-                                     "notes":  "新增「微软默认体」：\n· 「切换字体」列表最后新增一项微软默认体，直接用系统里的微软雅黑（没有则退回 Segoe UI），不使用启动器自带字体\n· 不想要可爱风时可以一键切回 Windows 默认的清爽字形，选择同样记进 config.json\n· 版本号 v1.11.20",
-                                     "patches":  [
-                                                     {
-                                                         "name":  "启动器",
-                                                         "url":  "v1.11.20/patch-launcher-1.11.20.zip",
-                                                         "sha1":  "8ae49ccb82d5d649d98e87dc10c28163db544ed8",
-                                                         "size":  118500
-                                                     }
-                                                 ]
-                                 },
-                     "1.11.21":  {
-                                     "from":  "1.11.20",
-                                     "notes":  "测试版（基于新增微软默认体的 1.11.20）：\n· 本版只改版本号，用于验证真实升级流程：1.11.20 → 1.11.21\n· 桌面端为 1.11.20，点「检查更新」应发现 v1.11.21，按钮变粉色并弹窗\n· 点「立即更新」后按提示重启，标题应变为 v1.11.21",
-                                     "patches":  [
-                                                     {
-                                                         "name":  "启动器",
-                                                         "url":  "v1.11.21/patch-launcher-1.11.21.zip",
-                                                         "sha1":  "c9dc921393c4b3ccd1b4b5c57566c17ac50edc8f",
-                                                         "size":  118504
-                                                     }
-                                                 ]
-                                 },
-                     "1.11.23":  {
-                                     "from":  "1.11.21",
-                                     "notes":  "界面与体验调整（累计本次全部改动）：\n· 设置新增「自动识别整合包」：启动器同级 / 上级找 .minecraft，路径失效或启动失败时自动切换\n· 启动 3 秒后自动检查更新，有新版把右上角按钮变成粉色「发现 vX」，不弹窗、不打断\n· 检查更新挪到后台线程，自动检测和手动点击都不会卡住\n· 设置新增「字体缩放」85% ~ 130%，窗口和弹窗一起跟着变大\n· 「去往生活」改名「归隐山林」；「更新详情」移到「切换背景」左边；更新详情滚轮调慢\n· 右侧三张卡片上移，修复「快捷」被底部状态栏挡住\n· 删除 versions 下多余的 1.20.1、1.20.1-forge-47.4.0，启动时清理空目录\n· 修复更新失败：补丁包里的目录项被当成文件处理\n· 版本号 v1.11.23",
-                                     "patches":  [
-                                                     {
-                                                         "name":  "启动器",
-                                                         "url":  "v1.11.23/patch-launcher-1.11.23.zip",
-                                                         "sha1":  "058694719c335ed811f1a61c57f3e08d123ac24a",
-                                                         "size":  125052
-                                                     },
-                                                     {
-                                                         "name":  "整合包",
-                                                         "url":  "v1.11.23/patch-pack-1.11.23.zip",
-                                                         "sha1":  "f1bda15b50c711d37039c651140ac3bba013768f",
-                                                         "size":  193
-                                                     }
-                                                 ]
-                                 },
-                     "1.11.24":  {
-                                     "from":  "1.11.23",
-                                     "notes":  "界面缩放改为整体缩放：\n· 「设置 → 界面缩放」现在会把整个界面一起放大 / 缩小：字体、按钮、间距、图标、弹窗尺寸同步变化（走 sun.java2d.uiScale）\n· 保存后自动重启启动器以应用缩放；窗口大小会按屏幕可用区域自动折回，不会超出屏幕\n· 版本号 v1.11.24",
-                                     "patches":  [
-                                                     {
-                                                         "name":  "启动器",
-                                                         "url":  "v1.11.24/patch-launcher-1.11.24.zip",
-                                                         "sha1":  "c068bb1c2929d899881aad963222e061651fc225",
-                                                         "size":  125354
-                                                     }
-                                                 ]
-                                 },
-                     "1.11.27":  {
-                                     "from":  "1.11.24",
-                                     "notes":  "界面与服务器地址更新（累计本次全部改动）：\n· 服务器地址切换到正式服 k5.ctymc.cn:16779，季节 / 天气 / 钓鱼数据取自 k5.ctymc.cn:16733\n· 季节与钓鱼比赛合并成一张卡片：左右滑动切换两页，左滑下一页、右滑上一页，带缓动和页点\n· 天气与游戏内时间并入钓鱼比赛页，不再单独占位\n· 所有卡片改为玻璃透明风格，背景图可以透出来\n· 底部通栏卡片改成右栏小卡片（玩家名 / 正版·离线登录 / 启动），与上方卡片同宽对齐\n· 移除主线路、备用线路和日志显示，卡片高度重新排布\n· 设置里整合背景切换与字体切换；公告标题精简为「公告」，内容改为本次更新说明\n· 修复季节文字显示错乱（嵌套字段解析错误）\n\n整合包更新：\n· 新增 Slate 系列界面模组（Core / Menu / HUD / Chat / Quests / Teams / Shops / Crafting / Building / Multiplayer / Profile / Config / Server / EarlyWindow），取代原来的 FTB 任务 / 团队 / 区块与 FancyMenu 界面\n· 删除 10 个旧模组：ftb-quests、ftb-teams、ftb-chunks、ftbquestlocalizer、questsadditions、certain_questing_additions、fancymenu、drippyloadingscreen、chat_heads、online_detector\n· 樱缘证券交易所 sunlitstocks 0.8.3：划入股市免手续费、划出收 0.5%，买入免手续费、卖出收 0.3%，新增每 2 分钟一次的独立买卖波动（K 线量能）\n· MuoniumPlayer 升级到 2.7.4\n· 新增材质包 Slate汉化、主菜单Logo，并同步启用状态（options.txt / configureddefaults\\options.txt）\n· 同步股市配置 config\\sunlitstocks.properties\n· 更新会同步画面与按键默认设置，旧文件备份在启动器 data\\backup 下\n\n· 版本号 v1.11.27\n",
-                                     "patches":  [
-                                                     {
-                                                         "name":  "启动器",
-                                                         "url":  "v1.11.27/patch-launcher-1.11.27.zip",
-                                                         "sha1":  "63c0cf2a59b466dd5bf84df4adef36b40c3e3bf9",
-                                                         "size":  109288
-                                                     },
-                                                     {
-                                                         "name":  "整合包",
-                                                         "url":  "v1.11.27/patch-pack-1.11.27.zip",
-                                                         "sha1":  "4ed1f3f2084626c7ea648ba3239f65d6367b2e68",
-                                                         "size":  36037533
-                                                     }
-                                                 ]
-                                 },
-                     "1.11.28":  {
-                                     "from":  "1.11.27",
-                                     "notes":  "启动器 v1.11.28（累计本次全部改动）：\n· 新增皮肤站登录：支持 LittleSkin 等皮肤站，填站点地址 + 邮箱 / 用户名 + 密码即可登录，进游戏自动加载皮肤；站点地址可换成其他 Yggdrasil 皮肤站\n· 正版账号长期保存：可以存多个账号，点一下就能切换，不用反复验证\n· 启动器窗口图标、任务栏图标换成服务器 logo\n· 取消设置里的界面缩放，改为拖动窗口边角 / 对角缩放，卡片自动适配大小\n· 记住窗口尺寸：下次启动保持上次关闭时的大小；设置里新增「初始化窗口尺寸」\n\n客户端：\n· 移除 EMI、REMI 两个模组（Slate 自带配方界面，避免重复和冲突）\n· 主菜单右上角文字改为「樱缘梦之乡 · 阳光谷」，左上角 logo 换成服务器 logo\n· 资源包「主菜单Logo」同步更新\n\n提示：皮肤站皮肤的显示需要从本启动器启动游戏；正版与离线登录进服后 UUID 一致，原有存档不受影响。",
-                                     "patches":  [
-                                                     {
-                                                         "name":  "启动器",
-                                                         "url":  "v1.11.28/patch-launcher-1.11.28.zip",
-                                                         "sha1":  "fd427d0f2338b8ba7afd3d09cb06f896883ffa1d",
-                                                         "size":  498304
-                                                     },
-                                                     {
-                                                         "name":  "整合包",
-                                                         "url":  "v1.11.28/patch-pack-1.11.28.zip",
-                                                         "sha1":  "72c1323d6e0decbd33072ab4c7ba0d863412d656",
-                                                         "size":  31045
-                                                     }
-                                                 ]
-                                 },
-                     "1.11.29":  {
-                                     "from":  "1.11.28",
-                                     "notes":  "回退更新：恢复到经典界面（累计本次全部改动）\n· 移除 Slate 系列界面模组（共 14 个），界面回到原来的经典风格\n· 移除主菜单定制资源包，主菜单恢复原版样式和 logo，并清理 options.txt 里失效的资源包引用\n· 恢复主菜单与加载界面：FancyMenu、Drippy Loading Screen\n· 恢复 FTB 任务、FTB 团队、FTB 区块，以及任务汉化和任务扩展\n· 恢复 EMI / REMI 物品与配方浏览界面\n· 恢复聊天头像、在线检测这些原界面增强\n· 启动窗口提供者从 slate_early_window 改回 default（Forge 默认）\n· 存档、背包、领地、任务进度和按键设置都不受影响\n\n启动器 v1.11.29：版本号随本次回退一并更新，皮肤站登录（LittleSkin）、多账号切换、拖边角缩放等功能保持不变。",
-                                     "patches":  [
-                                                     {
-                                                         "name":  "启动器",
-                                                         "url":  "v1.11.29/patch-launcher-1.11.29.zip",
-                                                         "sha1":  "998f6f12fedb6e571111802ef1a8cf7b48611ad6",
-                                                         "size":  122446
-                                                     },
-                                                     {
-                                                         "name":  "整合包",
-                                                         "url":  "v1.11.29/patch-pack-1.11.29.zip",
-                                                         "sha1":  "5bc69f85778e7864a38cd6de5a724410315b1604",
-                                                         "size":  9453135
-                                                     }
-                                                 ]
-                                 }
-                 }
+  "latest": "1.11.29",
+  "versions": {
+    "1.11.1": {
+      "from": "1.11.0",
+      "notes": "一键更新正式接入：\n· 右上角「检查更新」→「立即更新」，自动下载补丁、sha1 校验、备份后覆盖，重启生效\n· 更新源：GitHub 仓库 Yomicer/YYMZX_STARTER_UPDATER，直连失败自动切 jsDelivr 镜像\n· 公告新增「一键更新功能已接入」说明\n· 玩家存档、光影、按键设置不会被覆盖",
+      "patches": [
+        {
+          "name": "启动器",
+          "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Yomicer/YYMZX_STARTER_UPDATER/main/v1.11.1/patch-launcher-1.11.1.zip",
+          "sha1": "3d476666657a42eacb6193fd441dd08aefa55947",
+          "size": 89929
+        }
+      ]
+    },
+    "1.11.2": {
+      "from": "1.11.1",
+      "notes": "跨版本增量更新：\n· 落后多个版本时按顺序逐级打补丁（1.11.0 → 1.11.1 → 1.11.2）\n· 更新源新增国内镜像：testingcf / fastly jsDelivr、gh-proxy，GitHub 直连被墙也能更新\n· 更新完成后重启启动器，版本号即为 1.11.2",
+      "patches": [
+        {
+          "name": "启动器",
+          "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Yomicer/YYMZX_STARTER_UPDATER/main/v1.11.2/patch-launcher-1.11.2.zip",
+          "sha1": "949ebdd179deaecb5415feabc620b06316f5ccfc",
+          "size": 92969
+        }
+      ]
+    },
+    "1.11.3": {
+      "from": "1.11.2",
+      "notes": "这次更新的是界面：\n· 打开启动器后自动检测一次更新，有新版直接弹窗\n· 更新弹窗改为无边框圆角样式，可拖动，右上角关闭 / Esc 关闭\n· 弹窗按钮换成樱花粉圆润样式，设置里的保存、浏览也一起换了\n· 版本号更新为 v1.11.3",
+      "patches": [
+        {
+          "name": "启动器",
+          "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Yomicer/YYMZX_STARTER_UPDATER/main/v1.11.3/patch-launcher-1.11.3.zip",
+          "sha1": "009f36fb032080be49cf4cc68fc98691ecf3bf70",
+          "size": 96442
+        }
+      ]
+    },
+    "1.11.4": {
+      "from": "1.11.3",
+      "notes": "界面更新 + 修复闪烁：\n· 修复鼠标移动时界面元素一会儿少这个一会儿少那个（圆角改用窗口裁剪，不再用透明背景）\n· 主窗口圆角半径 36，设置 / 启动日志 / 更新详情 三个弹窗无边框圆角、可拖动、Esc 关闭\n· 按钮统一樱花粉 / 奶油圆润样式\n· 取消启动自动检查，改为手动点「检查更新」\n· 版本号 v1.11.4",
+      "patches": [
+        {
+          "name": "启动器",
+          "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Yomicer/YYMZX_STARTER_UPDATER/main/v1.11.4/patch-launcher-1.11.4.zip",
+          "sha1": "4d72a94cdf82aadbf5ad01efcb6a8db67f91aac1",
+          "size": 100796
+        }
+      ]
+    },
+    "1.11.5": {
+      "from": "1.11.4",
+      "notes": "测试版（基于新的 1.11.4）：\n· 本版只改版本号，用于验证 1.11.4 → 1.11.5 的一键更新流程\n· 已包含 1.11.4 的闪烁修复与圆角界面\n· 更新完成后重启，左上角显示 v1.11.5",
+      "patches": [
+        {
+          "name": "启动器",
+          "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Yomicer/YYMZX_STARTER_UPDATER/main/v1.11.5/patch-launcher-1.11.5.zip",
+          "sha1": "bbba98fbf296d30b0e8cb35a5cd7121aac2f0327",
+          "size": 100827
+        }
+      ]
+    },
+    "1.11.6": {
+      "from": "1.11.5",
+      "notes": "检查更新修复：\n· 修复「GitHub 已发布新版本，启动器却提示已是最新」：jsDelivr 镜像会缓存旧清单，现在会继续询问后面的源，取版本号最高的清单\n· 更新源顺序调整：GitHub 直连 → gh-proxy 实时反代 → jsDelivr（cdn / testingcf / fastly），优先使用不缓存的源\n· 检查失败时会列出已尝试的镜像；总耗时仍限制在 30 秒内\n· 版本号 v1.11.6",
+      "patches": [
+        {
+          "name": "启动器",
+          "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Yomicer/YYMZX_STARTER_UPDATER/main/v1.11.6/patch-launcher-1.11.6.zip",
+          "sha1": "69a2ccbb68ae41d7ef386443011e35b6f490bf6a",
+          "size": 96509
+        }
+      ]
+    },
+    "1.11.7": {
+      "from": "1.11.6",
+      "notes": "测试版（基于修好检查更新的 1.11.6）：\n· 本版只改版本号，用于验证真实升级流程：1.11.6 → 1.11.7\n· 桌面端为 1.11.6，点「检查更新」应当能发现 v1.11.7 并直接升级\n· 更新完成后重启，左上角标题显示 v1.11.7",
+      "patches": [
+        {
+          "name": "启动器",
+          "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Yomicer/YYMZX_STARTER_UPDATER/main/v1.11.7/patch-launcher-1.11.7.zip",
+          "sha1": "10575060a96507236e16a353f9831ebfa6ac5702",
+          "size": 96511
+        }
+      ]
+    },
+    "1.11.8": {
+      "from": "1.11.7",
+      "notes": "修复「更新失败：另一个程序正在使用此文件」\n· 启动器运行中会占用 app\\SunlitLauncher.jar，Windows 下无法直接覆盖，之前会报「更新失败」\n· 现在遇到被占用的文件会先放进 data\\update\\staged，点「重启启动器」后由脚本在退出后自动替换，再拉起启动器\n· 其余可覆盖的文件仍然立即更新，旧文件照常备份到 data\\backup\\<时间戳>\n· 更新窗口会提示「还有 N 个文件在启动器运行中无法覆盖，重启时自动替换」\n· 版本号 v1.11.8",
+      "patches": [
+        {
+          "name": "启动器",
+          "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Yomicer/YYMZX_STARTER_UPDATER/main/v1.11.8/patch-launcher-1.11.8.zip",
+          "sha1": "568f11d80745e771f860a211eb8864b3d2a18903",
+          "size": 98813
+        }
+      ]
+    },
+    "1.11.9": {
+      "from": "1.11.8",
+      "notes": "测试版（基于修好「文件占用」的 1.11.8）：\n· 本版只改版本号，用于验证真实升级流程：1.11.8 → 1.11.9\n· 桌面端为 1.11.8，点「检查更新」应发现 v1.11.9，点「立即更新」后按提示重启\n· 重启时脚本会在退出后替换 jar 再拉起启动器，左上角标题应变为 v1.11.9",
+      "patches": [
+        {
+          "name": "启动器",
+          "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Yomicer/YYMZX_STARTER_UPDATER/main/v1.11.9/patch-launcher-1.11.9.zip",
+          "sha1": "b49cfb9b325667125212125c2cb6243c4a73a275",
+          "size": 98813
+        }
+      ]
+    },
+    "1.11.10": {
+      "from": "1.11.9",
+      "notes": "新增正版 / 离线两种登录方式\n· 右下角多了一行账号状态：「正版 · 名字」或「离线 · 名字」，旁边是「正版登录」「离线登录」两个按钮\n· 正版登录走微软设备码流程：弹窗里给出代码和 https://www.microsoft.com/link，浏览器授权后自动取回 Minecraft 档案，无需手动填令牌\n· 登录信息保存在 data\\account.json，下次启动自动用 refresh_token 续期；令牌过期会在启动前自动刷新\n· 正版启动时用户名 / UUID / 访问令牌都来自正版档案（userType=msa），离线沿用原来的 OfflinePlayer UUID\n· 离线登录仍然可以随时切回，正版令牌会保留\n· 版本号 v1.11.10",
+      "patches": [
+        {
+          "name": "启动器",
+          "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Yomicer/YYMZX_STARTER_UPDATER/main/v1.11.10/patch-launcher-1.11.10.zip",
+          "sha1": "a611a23afa253f404060c6dc429f0facaf43f7cd",
+          "size": 110873
+        }
+      ]
+    },
+    "1.11.11": {
+      "from": "1.11.10",
+      "notes": "修复正版登录失败（Remote host terminated the handshake）\n· 原因是启动器所在网络下 Java 走 IPv6 连 login.live.com 会被重置握手，现在统一强制 IPv4（启动器与打包参数都加了）\n· 正版登录的「等待浏览器授权」不再报握手错误；网络类错误也会给出中文提示\n· 顺带让更新检查在同样网络下更稳（jsDelivr 的握手失败也是同一原因）\n· 版本号 v1.11.11",
+      "patches": [
+        {
+          "name": "启动器",
+          "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Yomicer/YYMZX_STARTER_UPDATER/main/v1.11.11/patch-launcher-1.11.11.zip",
+          "sha1": "75e3ffcae595362d6499ca66f06251d1a9c1f5fe",
+          "size": 111252
+        }
+      ]
+    },
+    "1.11.12": {
+      "from": "1.11.11",
+      "notes": "界面优化：\n· 右侧「服务器」卡片里的服务器 logo 放大（28 → 46 像素），卡片高度相应加高，不再挤在一起\n· 更新详情里的启动器更新记录只保留 v1.11.5 及以后，清掉更早的历史\n· 版本号 v1.11.12",
+      "patches": [
+        {
+          "name": "启动器",
+          "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Yomicer/YYMZX_STARTER_UPDATER/main/v1.11.12/patch-launcher-1.11.12.zip",
+          "sha1": "2d88f840ec49bb3d31157688c10f14f97b6b6a4e",
+          "size": 113521
+        }
+      ]
+    },
+    "1.11.13": {
+      "from": "1.11.12",
+      "notes": "测试版（基于放大服务器 logo 的 1.11.12）：\n· 本版只改版本号，用于验证真实升级流程：1.11.12 → 1.11.13\n· 桌面端为 1.11.12，点「检查更新」应发现 v1.11.13，点「立即更新」后按提示重启\n· 重启后左上角标题应变为 v1.11.13",
+      "patches": [
+        {
+          "name": "启动器",
+          "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Yomicer/YYMZX_STARTER_UPDATER/main/v1.11.13/patch-launcher-1.11.13.zip",
+          "sha1": "e3ba7c9889384b6b456beb203647202f6079fe6a",
+          "size": 111270
+        }
+      ]
+    },
+    "1.11.14": {
+      "from": "1.11.13",
+      "notes": "可爱风与提示优化：\n· 全部界面字体换成自带的「站酷快乐体」（assets\\fonts\\ZCOOLKuaiLe-Regular.ttf），按钮、标题、公告、日志都是圆润可爱的字形\n· 检查更新发现新版本时，右上角按钮会变成樱花粉实心 +「发现 v版本号」，白字看得清（以前白字在奶油底上看不见）\n· 没有新版本时按钮恢复成原来的奶油描边样式\n· 更新详情、更新窗口正文仍用支持 emoji 的字体，表情不会变方框\n· 版本号 v1.11.14",
+      "patches": [
+        {
+          "name": "启动器",
+          "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Yomicer/YYMZX_STARTER_UPDATER/main/v1.11.14/patch-launcher-1.11.14.zip",
+          "sha1": "f016bb06ae77dbf0fef4791b78c3a07aac3841fc",
+          "size": 1222986
+        }
+      ]
+    },
+    "1.11.15": {
+      "from": "1.11.14",
+      "notes": "测试版（基于可爱字体 + 粉色更新按钮的 1.11.14）：\n· 本版只改版本号，用于验证真实升级流程：1.11.14 → 1.11.15\n· 桌面端为 1.11.14，点「检查更新」应发现 v1.11.15，按钮变粉色并弹窗\n· 点「立即更新」后按提示重启，标题应变为 v1.11.15",
+      "patches": [
+        {
+          "name": "启动器",
+          "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Yomicer/YYMZX_STARTER_UPDATER/main/v1.11.15/patch-launcher-1.11.15.zip",
+          "sha1": "65ce28a4d4db373e1af2335c04db327ea41163b8",
+          "size": 111918
+        }
+      ]
+    },
+    "1.11.16": {
+      "from": "1.11.15",
+      "notes": "多种可爱字体 + 字体切换：\n· 新增字体包（assets\\fonts）：快乐体、云朵体、软萌体、手写体、清新体、行书体，共 6 种\n· 顶栏新增「切换字体」按钮，弹窗里每一行都用对应字体渲染预览（「快乐体 扛起锄头 · 樱缘梦之乡」），点一下就切换并立即生效\n· 当前字体在列表里用樱花粉高亮 +「使用中」标记；选择会记进 config.json，下次启动沿用\n· 往 启动器\\assets\\fonts 里放入新的 ttf/otf，字体会自动出现在列表里（比如你自己找的描边字体）\n· 更新详情、更新说明正文仍用支持 emoji 的字体，表情不会变方框\n· 版本号 v1.11.16",
+      "patches": [
+        {
+          "name": "启动器",
+          "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Yomicer/YYMZX_STARTER_UPDATER/main/v1.11.16/patch-launcher-1.11.16.zip",
+          "sha1": "94133506f05e3295351787e814e9ff82dd5211d3",
+          "size": 7339670
+        }
+      ]
+    },
+    "1.11.17": {
+      "from": "1.11.16",
+      "notes": "测试版（基于多字体切换的 1.11.16）：\n· 本版只改版本号，用于验证真实升级流程：1.11.16 → 1.11.17\n· 桌面端为 1.11.16，点「检查更新」应发现 v1.11.17，按钮变粉色并弹窗\n· 点「立即更新」后按提示重启，标题应变为 v1.11.17",
+      "patches": [
+        {
+          "name": "启动器",
+          "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Yomicer/YYMZX_STARTER_UPDATER/main/v1.11.17/patch-launcher-1.11.17.zip",
+          "sha1": "7df3b27c99e8cadec3f622f41df5228af91f0ad6",
+          "size": 118151
+        }
+      ]
+    },
+    "1.11.18": {
+      "from": "1.11.17",
+      "notes": "界面字号放大：\n· 公告正文 12 → 14，标题 15 → 17\n· 服务器卡片：标题 14 → 16，「在线 x / y」20 → 22，版本/延迟/MOTD 11 → 13，卡片加高\n· 世界 · 季节卡片：标题 14 → 16，主要数值 16 → 20，副文字 10 → 12，卡片加高\n· 底部状态栏：主线路/备用 12 → 14，Java/内存信息 10 → 12\n· 快捷卡片标题 14 → 16，保持与其它卡片一致\n· 版本号 v1.11.18",
+      "patches": [
+        {
+          "name": "启动器",
+          "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Yomicer/YYMZX_STARTER_UPDATER/main/v1.11.18/patch-launcher-1.11.18.zip",
+          "sha1": "b752d0b6294012627d21611cd263c2ce459138da",
+          "size": 118164
+        }
+      ]
+    },
+    "1.11.19": {
+      "from": "1.11.18",
+      "notes": "测试版（基于字号放大的 1.11.18）：\n· 本版只改版本号，用于验证真实升级流程：1.11.18 → 1.11.19\n· 桌面端为 1.11.18，点「检查更新」应发现 v1.11.19，按钮变粉色并弹窗\n· 点「立即更新」后按提示重启，标题应变为 v1.11.19",
+      "patches": [
+        {
+          "name": "启动器",
+          "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Yomicer/YYMZX_STARTER_UPDATER/main/v1.11.19/patch-launcher-1.11.19.zip",
+          "sha1": "a4f3f3824c55952d46eb1f2cfc1acb3657c0f377",
+          "size": 118162
+        }
+      ]
+    },
+    "1.11.20": {
+      "from": "1.11.19",
+      "notes": "新增「微软默认体」：\n· 「切换字体」列表最后新增一项微软默认体，直接用系统里的微软雅黑（没有则退回 Segoe UI），不使用启动器自带字体\n· 不想要可爱风时可以一键切回 Windows 默认的清爽字形，选择同样记进 config.json\n· 版本号 v1.11.20",
+      "patches": [
+        {
+          "name": "启动器",
+          "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Yomicer/YYMZX_STARTER_UPDATER/main/v1.11.20/patch-launcher-1.11.20.zip",
+          "sha1": "8ae49ccb82d5d649d98e87dc10c28163db544ed8",
+          "size": 118500
+        }
+      ]
+    },
+    "1.11.21": {
+      "from": "1.11.20",
+      "notes": "测试版（基于新增微软默认体的 1.11.20）：\n· 本版只改版本号，用于验证真实升级流程：1.11.20 → 1.11.21\n· 桌面端为 1.11.20，点「检查更新」应发现 v1.11.21，按钮变粉色并弹窗\n· 点「立即更新」后按提示重启，标题应变为 v1.11.21",
+      "patches": [
+        {
+          "name": "启动器",
+          "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Yomicer/YYMZX_STARTER_UPDATER/main/v1.11.21/patch-launcher-1.11.21.zip",
+          "sha1": "c9dc921393c4b3ccd1b4b5c57566c17ac50edc8f",
+          "size": 118504
+        }
+      ]
+    },
+    "1.11.23": {
+      "from": "1.11.21",
+      "notes": "界面与体验调整（累计本次全部改动）：\n· 设置新增「自动识别整合包」：启动器同级 / 上级找 .minecraft，路径失效或启动失败时自动切换\n· 启动 3 秒后自动检查更新，有新版把右上角按钮变成粉色「发现 vX」，不弹窗、不打断\n· 检查更新挪到后台线程，自动检测和手动点击都不会卡住\n· 设置新增「字体缩放」85% ~ 130%，窗口和弹窗一起跟着变大\n· 「去往生活」改名「归隐山林」；「更新详情」移到「切换背景」左边；更新详情滚轮调慢\n· 右侧三张卡片上移，修复「快捷」被底部状态栏挡住\n· 删除 versions 下多余的 1.20.1、1.20.1-forge-47.4.0，启动时清理空目录\n· 修复更新失败：补丁包里的目录项被当成文件处理\n· 版本号 v1.11.23",
+      "patches": [
+        {
+          "name": "启动器",
+          "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Yomicer/YYMZX_STARTER_UPDATER/main/v1.11.23/patch-launcher-1.11.23.zip",
+          "sha1": "058694719c335ed811f1a61c57f3e08d123ac24a",
+          "size": 125052
+        },
+        {
+          "name": "整合包",
+          "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Yomicer/YYMZX_STARTER_UPDATER/main/v1.11.23/patch-pack-1.11.23.zip",
+          "sha1": "f1bda15b50c711d37039c651140ac3bba013768f",
+          "size": 193
+        }
+      ]
+    },
+    "1.11.24": {
+      "from": "1.11.23",
+      "notes": "界面缩放改为整体缩放：\n· 「设置 → 界面缩放」现在会把整个界面一起放大 / 缩小：字体、按钮、间距、图标、弹窗尺寸同步变化（走 sun.java2d.uiScale）\n· 保存后自动重启启动器以应用缩放；窗口大小会按屏幕可用区域自动折回，不会超出屏幕\n· 版本号 v1.11.24",
+      "patches": [
+        {
+          "name": "启动器",
+          "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Yomicer/YYMZX_STARTER_UPDATER/main/v1.11.24/patch-launcher-1.11.24.zip",
+          "sha1": "c068bb1c2929d899881aad963222e061651fc225",
+          "size": 125354
+        }
+      ]
+    },
+    "1.11.27": {
+      "from": "1.11.24",
+      "notes": "界面与服务器地址更新（累计本次全部改动）：\n· 服务器地址切换到正式服 k5.ctymc.cn:16779，季节 / 天气 / 钓鱼数据取自 k5.ctymc.cn:16733\n· 季节与钓鱼比赛合并成一张卡片：左右滑动切换两页，左滑下一页、右滑上一页，带缓动和页点\n· 天气与游戏内时间并入钓鱼比赛页，不再单独占位\n· 所有卡片改为玻璃透明风格，背景图可以透出来\n· 底部通栏卡片改成右栏小卡片（玩家名 / 正版·离线登录 / 启动），与上方卡片同宽对齐\n· 移除主线路、备用线路和日志显示，卡片高度重新排布\n· 设置里整合背景切换与字体切换；公告标题精简为「公告」，内容改为本次更新说明\n· 修复季节文字显示错乱（嵌套字段解析错误）\n\n整合包更新：\n· 新增 Slate 系列界面模组（Core / Menu / HUD / Chat / Quests / Teams / Shops / Crafting / Building / Multiplayer / Profile / Config / Server / EarlyWindow），取代原来的 FTB 任务 / 团队 / 区块与 FancyMenu 界面\n· 删除 10 个旧模组：ftb-quests、ftb-teams、ftb-chunks、ftbquestlocalizer、questsadditions、certain_questing_additions、fancymenu、drippyloadingscreen、chat_heads、online_detector\n· 樱缘证券交易所 sunlitstocks 0.8.3：划入股市免手续费、划出收 0.5%，买入免手续费、卖出收 0.3%，新增每 2 分钟一次的独立买卖波动（K 线量能）\n· MuoniumPlayer 升级到 2.7.4\n· 新增材质包 Slate汉化、主菜单Logo，并同步启用状态（options.txt / configureddefaults\\options.txt）\n· 同步股市配置 config\\sunlitstocks.properties\n· 更新会同步画面与按键默认设置，旧文件备份在启动器 data\\backup 下\n\n· 版本号 v1.11.27\n",
+      "patches": [
+        {
+          "name": "启动器",
+          "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Yomicer/YYMZX_STARTER_UPDATER/main/v1.11.27/patch-launcher-1.11.27.zip",
+          "sha1": "63c0cf2a59b466dd5bf84df4adef36b40c3e3bf9",
+          "size": 109288
+        },
+        {
+          "name": "整合包",
+          "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Yomicer/YYMZX_STARTER_UPDATER/main/v1.11.27/patch-pack-1.11.27.zip",
+          "sha1": "4ed1f3f2084626c7ea648ba3239f65d6367b2e68",
+          "size": 36037533
+        }
+      ]
+    },
+    "1.11.28": {
+      "from": "1.11.27",
+      "notes": "启动器 v1.11.28（累计本次全部改动）：\n· 新增皮肤站登录：支持 LittleSkin 等皮肤站，填站点地址 + 邮箱 / 用户名 + 密码即可登录，进游戏自动加载皮肤；站点地址可换成其他 Yggdrasil 皮肤站\n· 正版账号长期保存：可以存多个账号，点一下就能切换，不用反复验证\n· 启动器窗口图标、任务栏图标换成服务器 logo\n· 取消设置里的界面缩放，改为拖动窗口边角 / 对角缩放，卡片自动适配大小\n· 记住窗口尺寸：下次启动保持上次关闭时的大小；设置里新增「初始化窗口尺寸」\n\n客户端：\n· 移除 EMI、REMI 两个模组（Slate 自带配方界面，避免重复和冲突）\n· 主菜单右上角文字改为「樱缘梦之乡 · 阳光谷」，左上角 logo 换成服务器 logo\n· 资源包「主菜单Logo」同步更新\n\n提示：皮肤站皮肤的显示需要从本启动器启动游戏；正版与离线登录进服后 UUID 一致，原有存档不受影响。",
+      "patches": [
+        {
+          "name": "启动器",
+          "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Yomicer/YYMZX_STARTER_UPDATER/main/v1.11.28/patch-launcher-1.11.28.zip",
+          "sha1": "fd427d0f2338b8ba7afd3d09cb06f896883ffa1d",
+          "size": 498304
+        },
+        {
+          "name": "整合包",
+          "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Yomicer/YYMZX_STARTER_UPDATER/main/v1.11.28/patch-pack-1.11.28.zip",
+          "sha1": "72c1323d6e0decbd33072ab4c7ba0d863412d656",
+          "size": 31045
+        }
+      ]
+    },
+    "1.11.29": {
+      "from": "1.11.28",
+      "notes": "回退更新：恢复到经典界面（累计本次全部改动）\n· 移除 Slate 系列界面模组（共 14 个），界面回到原来的经典风格\n· 移除主菜单定制资源包，主菜单恢复原版样式和 logo，并清理 options.txt 里失效的资源包引用\n· 恢复主菜单与加载界面：FancyMenu、Drippy Loading Screen\n· 恢复 FTB 任务、FTB 团队、FTB 区块，以及任务汉化和任务扩展\n· 恢复 EMI / REMI 物品与配方浏览界面\n· 恢复聊天头像、在线检测这些原界面增强\n· 启动窗口提供者从 slate_early_window 改回 default（Forge 默认）\n· 存档、背包、领地、任务进度和按键设置都不受影响\n\n启动器 v1.11.29：\n· 修复部分网络下更新失败（证书校验失败 / 连接被中断）的问题，下载补丁时自动切换 gh-proxy、raw、jsDelivr 等镜像\n· 皮肤站登录（LittleSkin）、多账号切换、拖边角缩放等功能保持不变",
+      "patches": [
+        {
+          "name": "启动器",
+          "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Yomicer/YYMZX_STARTER_UPDATER/main/v1.11.29/patch-launcher-1.11.29.zip",
+          "sha1": "37ed8396074f0c29056b4b0e78cfd2e7a7d8f072",
+          "size": 123893
+        },
+        {
+          "name": "整合包",
+          "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Yomicer/YYMZX_STARTER_UPDATER/main/v1.11.29/patch-pack-1.11.29.zip",
+          "sha1": "2837b0c1bb96b58647c600f815ef35b8ae56ba5d",
+          "size": 9453135
+        }
+      ]
+    }
+  }
 }
