@@ -321,19 +321,19 @@
                                  },
                      "1.11.29":  {
                                      "from":  "1.11.28",
-                                     "notes":  "回退更新：恢复到经典界面（累计本次全部改动）\n· 移除 Slate 系列界面模组（共 14 个），界面回到原来的经典风格\n· 恢复主菜单与加载界面：FancyMenu、Drippy Loading Screen\n· 恢复 FTB 任务、FTB 团队、FTB 区块，以及任务汉化和任务扩展\n· 恢复 EMI / REMI 物品与配方浏览界面\n· 恢复聊天头像、在线检测这些原界面增强\n· 启动窗口提供者从 slate_early_window 改回 default（Forge 默认）\n· 存档、背包、领地、任务进度和按键设置都不受影响\n\n启动器 v1.11.29：版本号随本次回退一并更新，皮肤站登录（LittleSkin）、多账号切换、拖边角缩放等功能保持不变。",
+                                     "notes":  "回退更新：恢复到经典界面（累计本次全部改动）\n· 移除 Slate 系列界面模组（共 14 个），界面回到原来的经典风格\n· 移除主菜单定制资源包，主菜单恢复原版样式和 logo，并清理 options.txt 里失效的资源包引用\n· 恢复主菜单与加载界面：FancyMenu、Drippy Loading Screen\n· 恢复 FTB 任务、FTB 团队、FTB 区块，以及任务汉化和任务扩展\n· 恢复 EMI / REMI 物品与配方浏览界面\n· 恢复聊天头像、在线检测这些原界面增强\n· 启动窗口提供者从 slate_early_window 改回 default（Forge 默认）\n· 存档、背包、领地、任务进度和按键设置都不受影响\n\n启动器 v1.11.29：版本号随本次回退一并更新，皮肤站登录（LittleSkin）、多账号切换、拖边角缩放等功能保持不变。",
                                      "patches":  [
                                                      {
                                                          "name":  "启动器",
                                                          "url":  "v1.11.29/patch-launcher-1.11.29.zip",
-                                                         "sha1":  "dbfe700c36a40a4f8a13bb9e5be7a17708c1ec41",
-                                                         "size":  122390
+                                                         "sha1":  "998f6f12fedb6e571111802ef1a8cf7b48611ad6",
+                                                         "size":  122446
                                                      },
                                                      {
                                                          "name":  "整合包",
                                                          "url":  "v1.11.29/patch-pack-1.11.29.zip",
-                                                         "sha1":  "dd2d4f04df1d56e33ee81f726826f9f41ee1e0d6",
-                                                         "size":  9444230
+                                                         "sha1":  "5bc69f85778e7864a38cd6de5a724410315b1604",
+                                                         "size":  9453135
                                                      }
                                                  ]
                                  }
