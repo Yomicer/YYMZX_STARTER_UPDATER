@@ -1,5 +1,5 @@
 {
-  "latest": "1.11.31",
+  "latest": "1.11.32",
   "versions": {
     "1.11.1": {
       "from": "1.11.0",
@@ -370,6 +370,24 @@
           "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Yomicer/YYMZX_STARTER_UPDATER/main/v1.11.31/patch-pack-1.11.31.zip",
           "sha1": "a7f72306bf4ff4e00e216cea6173044f352ce302",
           "size": 5607
+        }
+      ]
+    },
+    "1.11.32": {
+      "from": "1.11.31",
+      "notes": "本次更新 v1.11.32：股市重构\n· 市价单不再一口价成交：盘口拆成多个价位，大单逐档吃单，买卖数量越大均价偏离现价越多（真实滑点）\n· 每个价位挂单数量有限，被吃掉后需要一段时间才补回，不再出现一个价位无限量\n· 限价单只吃到自己的限价为止，剩余部分正常挂单等待成交\n· 总股本会波动：每隔一段时间随机增发或回购，交易页盘口标题可看到「流通」数量\n· 最近成交新增方向标注：买入 / 卖出 / 做空 / 平空\n\nv1.11.31：\n· 游戏窗口左上角的图标换成服务器 logo\n\nv1.11.30：\n· 新增 FPS 减速器；启动窗口改回 fmlearlywindow，加载动画恢复原版\n· 启动器修复部分网络下更新失败，下载补丁自动切换镜像\n\nv1.11.29 回退更新：\n· 移除 Slate 系列界面模组，恢复经典界面；移除主菜单定制资源包\n· 恢复 FancyMenu / Drippy、FTB 任务三件套、EMI / REMI、聊天头像、在线检测\n· 存档、背包、领地、任务进度和按键设置都不受影响",
+      "patches": [
+        {
+          "name": "启动器",
+          "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Yomicer/YYMZX_STARTER_UPDATER/main/v1.11.32/patch-launcher-1.11.32.zip",
+          "sha1": "b2af8c59b4d88a74026516b7bcd9eddf2268d11c",
+          "size": 124251
+        },
+        {
+          "name": "整合包",
+          "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Yomicer/YYMZX_STARTER_UPDATER/main/v1.11.32/patch-pack-1.11.32.zip",
+          "sha1": "838fd0e3a94d6f2530eb47eb41331a1441df1b6c",
+          "size": 98280
         }
       ]
     }
